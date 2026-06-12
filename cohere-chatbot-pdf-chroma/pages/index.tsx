@@ -27,6 +27,8 @@ export default function Home() {
   const [isUploading, setIsUploading] = useState(false);
   const [uploadMessage, setUploadMessage] = useState<string | null>(null);
   const [uploadError, setUploadError] = useState<string | null>(null);
+  const [uploadProgress, setUploadProgress] = useState<number>(0);
+  const [uploadStage, setUploadStage] = useState<'idle' | 'uploading' | 'ingesting' | 'done'>('idle');
   const messageListRef = useRef<HTMLDivElement>(null);
   const textAreaRef = useRef<HTMLTextAreaElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -147,14 +149,6 @@ export default function Home() {
     }
   };
 
-  const fileToDataUrl = (file: File) =>
-    new Promise<string>((resolve, reject) => {
-      const reader = new FileReader();
-      reader.onload = () => resolve(String(reader.result));
-      reader.onerror = () => reject(new Error(`Failed to read ${file.name}`));
-      reader.readAsDataURL(file);
-    });
-
   const handleUpload = async (event: React.ChangeEvent<HTMLInputElement>) => {
     const selectedFiles = Array.from(event.target.files ?? []);
 
@@ -165,23 +159,22 @@ export default function Home() {
     setIsUploading(true);
     setUploadMessage(null);
     setUploadError(null);
+    setUploadProgress(10);
+    setUploadStage('uploading');
 
     try {
-      const files = await Promise.all(
-        selectedFiles.map(async (file) => ({
-          name: file.name,
-          type: file.type,
-          dataUrl: await fileToDataUrl(file),
-        })),
-      );
+      const formData = new FormData();
+      selectedFiles.forEach((file) => {
+        formData.append('files', file);
+      });
 
       const response = await fetch('/api/upload', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({ files }),
+        body: formData,
       });
+
+      setUploadProgress(50);
+      setUploadStage('ingesting');
 
       const data = await response.json();
 
@@ -189,17 +182,24 @@ export default function Home() {
         throw new Error(data.error || 'Failed to upload PDFs.');
       }
 
+      setUploadProgress(100);
+      setUploadStage('done');
       setUploadMessage(
-        `Uploaded ${files.length} PDF${files.length === 1 ? '' : 's'} and re-ingested your document collection.`,
+        `Uploaded ${selectedFiles.length} PDF${selectedFiles.length === 1 ? '' : 's'} and re-ingested your document collection.`,
       );
 
       if (fileInputRef.current) {
         fileInputRef.current.value = '';
       }
     } catch (error: any) {
+      setUploadStage('idle');
       setUploadError(error.message || 'Failed to upload PDFs.');
     } finally {
       setIsUploading(false);
+      setTimeout(() => {
+        setUploadProgress(0);
+        setUploadStage('idle');
+      }, 1200);
     }
   };
 
@@ -222,7 +222,7 @@ export default function Home() {
               <input
                 ref={fileInputRef}
                 type="file"
-                accept="application/pdf"
+                accept=".pdf"
                 multiple
                 className="hidden"
                 onChange={handleUpload}
@@ -230,6 +230,21 @@ export default function Home() {
               />
             </label>
           </div>
+          {isUploading && (
+            <div className="mt-3">
+              <div className="h-2 overflow-hidden rounded-full bg-slate-200">
+                <div
+                  className="h-full rounded-full bg-slate-900 transition-all duration-300"
+                  style={{ width: `${uploadProgress}%` }}
+                />
+              </div>
+              <p className="mt-2 text-sm text-slate-600">
+                {uploadStage === 'uploading' && 'Uploading PDF files...'}
+                {uploadStage === 'ingesting' && 'Ingesting documents into Chroma...'}
+                {uploadStage === 'done' && 'Upload complete.'}
+              </p>
+            </div>
+          )}
           {uploadMessage && (
             <p className="rounded-md border border-emerald-200 bg-emerald-50 p-3 text-sm text-emerald-700">
               {uploadMessage}
