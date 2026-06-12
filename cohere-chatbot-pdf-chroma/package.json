@@ -1,0 +1,61 @@
+{
+  "name": "cohere-langchain-pdf-chatbot",
+  "version": "1.1.0",
+  "private": true,
+  "license": "MIT",
+  "author": "Ram N Sangwan<twitter:@TheSkillPedia>",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint --ignore-path .gitignore \"**/*.+(ts|js|tsx)\"",
+    "format": "prettier --ignore-path .gitignore \"**/*.+(ts|js|tsx)\" --write",
+    "ingest": "tsx -r dotenv/config scripts/ingest-data.ts"
+  },
+  "dependencies": {
+    "@langchain/cohere": "^1.0.5",
+    "@langchain/community": "^1.1.29",
+    "@langchain/core": "^1.1.48",
+    "@microsoft/fetch-event-source": "^2.0.1",
+    "@radix-ui/react-accordion": "^1.2.13",
+    "chromadb": "^3.4.3",
+    "clsx": "^2.1.1",
+    "cohere": "^1.1.1",
+    "cohere-ai": "^8.0.0",
+    "dotenv": "^17.4.2",
+    "lucide-react": "^0.511.0",
+    "next": "16.2.9",
+    "pdf-parse": "^1.1.1",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-markdown": "^10.1.0",
+    "tailwind-merge": "^3.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.0",
+    "@types/node": "^25.9.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@typescript-eslint/parser": "^8.61.0",
+    "autoprefixer": "^10.5.0",
+    "eslint": "10.4.1",
+    "eslint-config-next": "16.2.9",
+    "postcss": "^8.5.15",
+    "prettier": "^3.8.4",
+    "tailwindcss": "^4.3.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "keywords": [
+    "starter",
+    "pinecone",
+    "typescript",
+    "nextjs",
+    "langchain",
+    "law",
+    "legal",
+    "pdf"
+  ]
+}
