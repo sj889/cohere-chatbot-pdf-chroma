@@ -1,0 +1,196 @@
+﻿Diagnose log at 2026-06-12T06:27:54Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\anind
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=MYHP-2022
+GIT_TRACE2_PARENT_SID=3d5f0e24-0863-49ef-bb88-384dcc242fe9
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+N8N_USE_TELEGRAM=true
+OneDrive=C:\Users\anind\OneDrive
+ChocolateyLastPathUpdate=134066570601116651
+RegionCode=NA
+DokanLibrary1_LibraryPath_x86=C:\Program Files\Dokan\Dokan Library-1.5.1\x86\lib\
+LC_CTYPE=C.UTF-8
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+N8N_USE_AI_FEATURES=true
+TEMP=C:\Users\anind\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\anind\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+COLORTERM=truecolor
+JAVA_HOME=C:\Program Files\Java\jdk-23
+USERDOMAIN=MYHP-2022
+platformcode=M8
+PROCESSOR_REVISION=9a03
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\anind\bin;C:\Program Files\Python312\Scripts\;C:\Program Files\Python312\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Vagrant\bin;C:\Program Files\PuTTY\;C:\Program Files\Java\jdk-23\bin;C:\Program Files\dotnet\;C:\Program Files\Apache\Maven\apache-maven-3.9.9\bin;C:\Program Files\Git\cmd;C:\Users\anind\AppData\Local\Microsoft\WindowsApps;C:\Users\anind\AppData\Roaming\npm;C:\Users\anind\Terraform;C:\Program Files\Amazon\AWSCLIV2\;;C:\Program Files\Docker\Docker\resources\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Users\anind\scoop\shims;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Vagrant\bin;C:\Program Files\PuTTY\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Java\jdk-23\bin;C:\Program Files\dotnet\;C:\Program Files\Apache\Maven\apache-maven-3.9.9\bin;C:\Users\anind\AppData\Local\Microsoft\WindowsApps;C:\Users\anind\Terraform;C:\Users\anind\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\anind\Downloads\chromedriver-win64\chromedriver.exe;;C:\Users\anind\AppData\Local\Microsoft\WindowsApps;C:\Users\anind\AppData\Roaming\npm;C:\Users\anind\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\anind\AppData\Local\Programs\Antigravity\bin
+EFC_7812_4126798990=1
+PROCESSOR_LEVEL=6
+NUMBER_OF_PROCESSORS=16
+DokanLibrary1_LibraryPath_x64=C:\Program Files\Dokan\Dokan Library-1.5.1\lib\
+PROMPT=$P$G
+ProgramFiles(x86)=C:\Program Files (x86)
+PUBLIC=C:\Users\Public
+SESSIONNAME=Console
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+TMP=C:\Users\anind\AppData\Local\Temp
+N8N_WORKFLOW_EVENTS_ENABLED=true
+asl.log=Destination=file
+N8N_USE_TUNNEL=true
+PLINK_PROTOCOL=ssh
+MAVEN_HOME=C:\Program Files\Apache\Maven\apache-maven-3.9.9
+ProgramFiles=C:\Program Files (x86)
+ChocolateyInstall=C:\ProgramData\chocolatey
+N8N_AI_FEATURES_ENABLED=true
+N8N_USE_GOOGLE_CREDENTIALS=true
+OnlineServices=Online Services
+N8N_USE_WEBHOOK_TUNNEL=true
+TMPDIR=C:\Users\anind\AppData\Local\Temp
+ProgramW6432=C:\Program Files
+DokanLibrary1=C:\Program Files\Dokan\Dokan Library-1.5.1\
+HOME=C:\Users\anind
+SystemRoot=C:\WINDOWS
+CommonProgramW6432=C:\Program Files\Common Files
+ZES_ENABLE_SYSMAN=1
+LOGONSERVER=\\MYHP-2022
+USERPROFILE=C:\Users\anind
+ProgramData=C:\ProgramData
+USERDOMAIN_ROAMINGPROFILE=MYHP-2022
+APPDATA=C:\Users\anind\AppData\Roaming
+HOMEDRIVE=C:
+PSModulePath=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+VBOX_MSI_INSTALL_PATH=C:\Program Files\Oracle\VirtualBox\
+USERNAME=anind
+PROCESSOR_ARCHITEW6432=AMD64
+PROCESSOR_ARCHITECTURE=x86
+EFC_7812_1592913036=1
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+SystemDrive=C:
+windir=C:\WINDOWS
+OneDriveConsumer=C:\Users\anind\OneDrive
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\anind\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\anind\AppData\Local\Temp\4a9947848a0fec194ec2d8ec'... OK
+Reading from temporary file 'C:\Users\anind\AppData\Local\Temp\4a9947848a0fec194ec2d8ec'... OK
+Deleting temporary file 'C:\Users\anind\AppData\Local\Temp\4a9947848a0fec194ec2d8ec'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\anind
+UserDataDirectoryPath: C:\Users\anind\.gcm
+GetCurrentDirectory(): C:\Users\anind\Documents\Playground\cohere-chatbot-pdf-chroma
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:64406/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.49.0.windows.1'
+Locating current repository...Git repository at 'C:/Users/anind/Documents/Playground/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/anind/.gitconfig	user.name=Your Name
+file:C:/Users/anind/.gitconfig	user.email=your@email.com
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/sjha889/cohere-chatbot-pdf-chroma.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\anind\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\anind\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
